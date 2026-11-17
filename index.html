@@ -7,7 +7,7 @@
 <body>
 <div class="header">
 <div class="left">
-<div class="Header-title"></div>
+<div class="Header-title">CINEMA SAGA</div>
 <nav class="nav-menu">
 <span class="Menu-item">
     <a href="" class="home-nav">HOME</a>
@@ -47,6 +47,132 @@
         <div class="search-bar">
             <input type="search" name="search" placeholder="Search for movies...">
             <button class="search-btn" id="movieSearchBtn">Search</button>
+        </div>
+    </div>
+</div>
+
+<div class="movie-section flex-container" id="movie">
+
+    <!-- Now showing -->
+     <div class="now-showing-container">
+        <div class="now-showing-header">
+            <h1>Now Showing</h1>
+        </div>
+        <div class="movie-card-grib" id="nowshowwinggrib">
+
+        </div>
+     </div>
+</div>
+<!-- COMING SOON -->
+<div class="now-showing-container">
+        <div class="now-showing-header">
+            <h1>COMING SOON</h1>
+        </div>
+        <div class="movie-card-grib" id="nowshowwinggrib">
+            
+        </div>
+     </div>
+</div>
+
+<div class="show-time-section flex-container" id="cinema">
+<div class="show-time-container">
+    <div class="show-header">
+        <h1>Showtime</h1>
+    </div>
+
+    <div class="showtime-content">
+        <div class="showtime-list">
+        <div class="showtime-card">
+            <h2 class="showtime-day">Monday - Thursday</h2>
+            <p class="showtime-hour">10:00 AM - 11:59 PM</p>
+            <span class="showtime-status">Open</span>
+        </div>
+        <div class="showtime-card">
+            <h2 class="showtime-day">Friday - Saturday</h2>
+            <p class="showtime-hour">10:00 AM - 2:00 AM</p>
+            <span class="showtime-status">Open</span>
+        </div>
+        <div class="showtime-card">
+            <h2 class="showtime-day">Sunday</h2>
+            <p class="showtime-hour">10:00 AM - 2:00 AM</p>
+            <span class="showtime-status">Open</span>
+        </div>
+        </div>
+    </div>
+</div>
+</div>
+
+<div class="movieModal" id="modal">
+    <div class="modal-content">
+        <span class="close">&times;</span>
+
+        <div class="modal-body">
+            <div class="modal-poster">
+                <img id="modalposter"  src="" alt="Movie poster">
+            </div>
+            <div class="modal-info">
+                <h2 id="movietitle"></h2>
+                <div class="movie-details">
+                    <p><strong>Genre:</strong><span id="modalGenre"></span></p>
+                    <p><strong>Duration:</strong><span id="modalGenre"></span></p>
+                    <p><strong>Rating:</strong><span id="modalGenre"></span></p>
+                </div>
+
+                <p id="modalDescription"></p>
+                <div class="showtime">
+                    <h3>Showtime</h3>
+                    <div class=""></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="booking-modal" id="modal">
+    <div class="modal-content booking-modal-content">
+        <span class="close booking-close">&times;</span>
+        <div class="booking-header">
+            <h2 class="bookingMovieTitle"></h2>
+
+            <p id="bookingShowtime"></p>
+        </div>
+        <div class="seating-container">
+            <div class="screen">
+                <div class="screen-label">SCREEN</div>
+            </div>
+            <div class="seating-chart" id="seatingchart">
+
+            </div>
+
+            <div class="seat-legend">
+                <div class="legend-item">
+                    <div class="seat-available"></div>
+                    <span>Available</span>
+                </div>
+                div class="seat-legend">
+                <div class="legend-item">
+                    <div class="seat-available"></div>
+                    <span>Selected</span>
+                </div>
+                div class="seat-legend">
+                <div class="legend-item">
+                    <div class="seat-available"></div>
+                    <span>Occupied</span>
+                </div>
+            </div>
+
+            <div class="booking-summary">
+                <div class="selected-seats">
+                    <span>Selected Seat <span id="selectedseatdisplay"></span></span>
+                </div>
+                <div class="total-price">
+                    <span>Total Price: $<span id="Totalprice">0.00</span></span>
+                </div>
+
+           <button class="
+           book-ticket-btn" id="bookTicketbtn">Book Ticket</button>
+
+            </div>
         </div>
     </div>
 </div>
