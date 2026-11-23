@@ -22,7 +22,7 @@ body{
     background: rgba(18, 18, 18, 0.9);
     z-index: 1000;
 }
-.header title{
+.header-title{
     color: #e50914;
     font-size: 1.8rem;
     font-weight: 700;
@@ -75,7 +75,7 @@ color: #e50914;
 .home-section{
 min-height: 100vh;
 background-color: #121212;
-background-image:url('./view-3d-cinema-theatre-room.jpg') ;
+background-image:linear-gradient(rgba(18,18,18,0.5),rgba(18,18,18,0.96))rl('./view-3d-cinema-theatre-room.jpg') ;
 background-position: center;
 background-size: cover;
 }
@@ -99,4 +99,45 @@ background-size: cover;
     font-size: clamp(2.5rem 6vw 5.3rem);
     font-weight: 700;
     line-height: 1.1;
+}
+
+.hero-subtext{
+    max-width:560px;
+    margin: 1.5rem auto 0;
+    color: #a9a9a9;
+    font-family: 1.05rem;
+}
+
+button{
+    font: inherit;
+}
+
+
+.cta-btn,
+.search-btn,
+.book-ticket-btn{
+
+    font-weight: 600;
+    border: 0;
+    cursor: pointer;
+    transition: transform 0.25s ease, background 0.25s ease,box-shadow 0.25s ease ;
+
+}
+
+.cta-btn{
+    margin-top: 2rem;
+    padding: 0.9rem 1.8rem;
+    border-radius: 4px;
+    background:#e50914;
+    color: #fff;
+    letter-spacing: 0.08em;
+    text-transform:uppercase ;
+}
+
+.cta-btn:hover,
+.search-btn:hover,
+.book-ticket-btn:hover{
+    background-color: #b20710;
+    transform: translate(-3px);
+    box-shadow: 0.8px 24px rgba(229,9,20,0.25);
 }
