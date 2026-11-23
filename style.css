@@ -91,11 +91,11 @@ background-size: cover;
 
 .hero-text{
     max-width: 760px;
-
+animation: herotextreveal 0.9s ease both;
 }
 
 .hero-header{
-    color: white;
+ color: white;
     font-size: clamp(2.5rem 6vw 5.3rem);
     font-weight: 700;
     line-height: 1.1;
@@ -121,7 +121,6 @@ button{
     border: 0;
     cursor: pointer;
     transition: transform 0.25s ease, background 0.25s ease,box-shadow 0.25s ease ;
-
 }
 
 .cta-btn{
@@ -141,3 +140,40 @@ button{
     transform: translate(-3px);
     box-shadow: 0.8px 24px rgba(229,9,20,0.25);
 }
+
+
+.search-section{
+border-top: 1px solid #e514;
+border-bottom: 1px solid #e514;
+background: #121212;
+}
+
+.search-section,
+.movie-section,
+.showtime-section{
+padding: 5rem 2vw;
+}
+
+.search-container,
+.now-showing-container,
+.coming-soon-container,
+.showtime-container{
+    width: min(100%, 1300px);
+    margin: 0 auto;
+
+}
+
+.search-btn{
+    max-width: 850px;
+    gap: 0.7rem;
+margin: 0 auto;
+ }
+
+ .search-input{
+flex: 1;
+padding: 0.9rem 1rem;
+border-radius: 4px;
+border: 1px solid rgba(169,169,169,0.4);
+outline: 0;
+background: #121212;
+color: #a9a9a9; }
