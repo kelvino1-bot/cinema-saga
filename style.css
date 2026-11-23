@@ -71,3 +71,20 @@ color: #e50914;
     cursor: pointer;
     display: none;
 }
+
+.home-section{
+min-height: 100vh;
+background-color: #121212;
+background-image:url('./view-3d-cinema-theatre-room.jpg') ;
+background-position: center;
+background-size: cover;
+}
+.hero-comtainer{
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 7rem 1.5rem 4rem;
+}
