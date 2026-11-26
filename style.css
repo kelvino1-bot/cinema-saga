@@ -3,6 +3,11 @@
     padding: 0;
     box-sizing: border-box;
 }
+
+html{
+    scroll-behavior: smooth;
+}
+
 body{
     background: #121212;
     color: #a9a9a9;
@@ -11,6 +16,23 @@ body{
     min-width: 320px;
     overflow-x: hidden;
 }
+.header-title
+.hero-header
+.now-showing-header h1
+.coming-soon-header
+.showtime-header h1
+.movie-title
+.modal-infoh2
+.booking-header
+.footer-section h4
+.footer-section h3
+.showtime-day{
+    font-family: INTER sans-serif;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+
+}
+
 .header{
     display: flex;
     width: 100%;
@@ -177,3 +199,19 @@ border: 1px solid rgba(169,169,169,0.4);
 outline: 0;
 background: #121212;
 color: #a9a9a9; }
+
+.search-input:focus{
+    border-color: #e50914;
+    box-shadow: 0 0 0 3px  rgba(229,9,20,0.15);
+}
+
+.search-input::placeholder{
+    color: rgba(169,169,169,0.6);
+}
+.search-btn,
+.book-ticket-btn{
+    color: rgb(255,255,255);
+    background-color: #e50914;
+    border-radius: 4px;
+    padding: 0.9em;
+}
