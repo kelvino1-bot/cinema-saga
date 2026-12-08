@@ -120,7 +120,7 @@ const moviesData = {
 const ticketPrice = 10
 let selectedMovie;
 let selectedSeat;
-let selectedShowtime;
+let selectedShowtime = [];
 
 const hamburger= document.querySelector('.menu-icon')
 const navmenu=document.querySelector('.nav-menu')
@@ -161,6 +161,7 @@ function loadMovies(){
   const comingSoonGrid=document.querySelector('#comingSoonGrid')
 
 nowShowingGrid.innerHTML=moviesData.Now-showing.map(mov => creatMoviecard(mov))
+comingSoonGrid.innerHTML=moviesData.Now-showing.map(mov => creatMoviecard(mov))
 }
 
 
@@ -168,7 +169,7 @@ function createcomingsooncard(movie){
   const starnum=Number(movie.rating)
   const star='&starf;'.repeat(Math.floor(starnum)/2) + '&star;'.repeat(5- Math.floor(starnum))
   return `
-  <div class="movie-card">
+  <div class="movie-card" onclick="openMovieModal(${movie.id})">
 <div class="movie-poster">
     <img src="${movie.poster}" alt="${movie.title}">
 <div class="movie-overlay"></div>
@@ -184,4 +185,28 @@ function createcomingsooncard(movie){
 </div>
 </div>
 `
+}
+function openMovieModal(movieid){
+  const movie = moviesData.nowShowing.find(m=> m.id === movieid)
+
+  if (!movie)
+  selectedMovie=movie;
+document.querySelector('#modalposter').src = movie.poster
+document.querySelector('#modalTitle').innerText= movie.title
+document.querySelector('#modalGenre').innerText= movie.genre
+document.querySelector('#modalDescription').innerText = movie.description
+document.querySelector('#modalDuration').innerText= movie.duration
+document.querySelector('#modalrating').innerText = movie.rating + '/10'
+const showtimeButton=document.querySelector('.showtimeButton')
+showtimeButton.innerHTML=movie.showtimes.map(time=>`<button class="showtime-btn"  onclick="selectshowtime(${time}">${time}</button>`
+ ).join('')
+movieModal.Style.design='block'
+}
+function closeMovieModal(){
+  movieModal.style.display ='none'
+  selectedMovie=null
+}
+
+function selectedShowtime(time){
+  selectedShowtime=time
 }
