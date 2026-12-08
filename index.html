@@ -1,225 +1,250 @@
+<!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cinema Saga </title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cinema Saga</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+    integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer">
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+    rel="stylesheet">
 
-<link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-<div class="header">
-<div class="left">
-<div class="Header-title"> <i class="fas fa-film"></i>CINEMA SAGA</div>
-<nav class="nav-menu">
-<span class="Menu-item">
-    <a href="" class="home-nav">HOME</a>
-</span>
-<span class="Menu-item">
-    <a href="" class="movie-nav">MOVIE</a>
-</span>
-<span class="Menu-item">
-    <a href="" class="Cinema-nav">SHOWTIME</a>
-</span>
-<span class="Menu-item">
-    <a href="" class="contact-nav">CONTACT</a>
-</span>
-</nav>
-
-<img src="menu.svg" alt="menu-icon" class="menu-icon">
-
-</div>
-<div class="right">
-
-</div>
-</div>
-<div class="home-section flex-container" id="home">
-<div class="hero-container">
-    <div class="hero-text">
-<h1 class="hero-header">The magic of the Big Screen Awaits</h1>
-<h3 class="hero-subtext">
-    Book ticket for this weeks biggest blockbuster and premium immersive experience.
-</h3>
-
+  <!-- Header Section -->
+  <div class="header">
+    <div class="left">
+      <div class="header-title">
+        <i class="fas fa-film"></i>
+        CINEMA SAGA
+      </div>
     </div>
-    <button class="cta-btn">BOOK NOW</button>
-</div>
-</div>
-<div class="search-section">
+    <div class="right">
+      <nav class="nav-menu">
+        <span class="menu-item">
+          <a href="#home" class="home-nav">Home</a>
+        </span>
+        <span class="menu-item">
+          <a href="#movie" class="movie-nav">Movie</a>
+        </span>
+        <span class="menu-item">
+          <a href="#cinema" class="cinema-nav">Showtime</a>
+        </span>
+        <span class="menu-item">
+          <a href="#contact" class="contact-nav">Contact</a>
+        </span>
+      </nav>
+      <img src="menu.svg" alt="menu" class="menu-icon">
+    </div>
+  </div>
+
+  <!-- Home Section -->
+  <div class="home-section flex-container" id="home">
+    <div class="hero-container">
+      <div class="hero-text">
+        <h1 class="hero-header">The Magic of the Big Screen Awaits</h1>
+        <h3 class="hero-subtext">
+          Book tickets for this week's biggest blockbusters and premium immersive experiences.
+        </h3>
+      </div>
+
+      <button class="cta-btn">BOOK NOW</button>
+    </div>
+  </div>
+
+  <!-- Search Section -->
+  <div class="search-section">
     <div class="search-container">
-        <div class="search-bar">
-            <input type="search" name="search" placeholder="Search for movies...">
-            <button class="search-btn" id="movieSearchBtn"> <i class="fas fa-search"></i>Search</button>
-        </div>
+      <div class="search-bar">
+        <input type="search" name="search-input" class="search-input" placeholder="Search for movies...">
+        <button class="search-btn" id="movieSearchBtn">
+          <i class="fas fa-search"></i>
+          Search
+        </button>
+      </div>
     </div>
-</div>
+  </div>
 
-<div class="movie-section flex-container" id="movie">
+  <!-- Movie Section -->
+  <div class="movie-section flex-container" id="movie">
 
-    <!-- Now showing -->
-     <div class="now-showing-container">
-        <div class="now-showing-header">
-            <h1>Now Showing</h1>
-        </div>
-        <div class="movie-card-grib" id="nowshowwinggrib">
+    <!-- Now Showing -->
+    <div class="now-showing-container">
+      <div class="now-showing-header">
+        <h1>Now Showing</h1>
+      </div>
 
-        </div>
-     </div>
-</div>
-<!-- COMING SOON -->
-<div class="now-showing-container">
-        <div class="now-showing-header">
-            <h1>COMING SOON</h1>
-        </div>
-        <div class="movie-card-grib" id="nowshowwinggrib">
-            
-        </div>
-     </div>
-</div>
-    <div class="showtime-content">
-        <div class="showtime-list">
-        <div class="showtime-card">
+      <div class="movie-card-grid" id="nowShowingGrid">
+        <!-- To be added by js -->
+      </div>
+    </div>
+
+    <!-- Coming Soon -->
+    <div class="coming-soon-container">
+      <div class="coming-soon-header">
+        <h1>Coming Soon</h1>
+      </div>
+
+      <div class="movie-card-grid" id="comingSoonGrid">
+        <!-- To be added by js -->
+         
+      </div>
+    </div>
+  </div>
+
+  <!-- Showtime Section -->
+  <div class="showtime-section flex-container" id="cinema">
+    <div class="showtime-container">
+      <div class="showtime-header">
+        <h1>Showtime</h1>
+      </div>
+
+      <div class="showtime-content">
+        <div class="showtime-list" id="showtimeList">
+          <div class="showtime-card">
             <h2 class="showtime-day">Monday - Thursday</h2>
-            <p class="showtime-hour">10:00 AM - 11:59 PM</p>
+            <p class="showtime-hours">10:00 AM - 11:59 PM</p>
             <span class="showtime-status">Open</span>
-        </div>
-        <div class="showtime-card">
+          </div>
+          <div class="showtime-card">
             <h2 class="showtime-day">Friday - Saturday</h2>
-            <p class="showtime-hour">10:00 AM - 2:00 AM</p>
+            <p class="showtime-hours">10:00 AM - 02:00 AM</p>
             <span class="showtime-status">Open</span>
-        </div>
-        <div class="showtime-card">
+          </div>
+          <div class="showtime-card">
             <h2 class="showtime-day">Sunday</h2>
-            <p class="showtime-hour">10:00 AM - 2:00 AM</p>
+            <p class="showtime-hours">11:00 AM - 10:00 PM</p>
             <span class="showtime-status">Open</span>
+          </div>
         </div>
-        </div>
+      </div>
     </div>
-</div>
-</div>
+  </div>
 
-<div class="movieModal" id="modal">
+  <!-- Modals -->
+  <!-- Movie Modal -->
+  <div id="movieModal" class="modal">
     <div class="modal-content">
-        <span class="close">&times;</span>
-
-        <div class="modal-body">
-            <div class="modal-poster">
-                <img id="modalposter"  src="" alt="Movie poster">
-            </div>
-            <div class="modal-info">
-                <h2 id="movietitle"></h2>
-                <div class="movie-details">
-                    <p><strong>Genre:</strong><span id="modalGenre"></span></p>
-                    <p><strong>Duration:</strong><span id="modalGenre"></span></p>
-                    <p><strong>Rating:</strong><span id="modalGenre"></span></p>
-                </div>
-
-                <p id="modalDescription"></p>
-                <div class="showtime">
-                    <h3>Showtime</h3>
-                    <div class=""></div>
-                </div>
-            </div>
+      <span class="close">&times;</span>
+      <div class="modal-body">
+        <div class="modal-poster">
+          <img id="modalPoster" src="" alt="Movie Poster">
         </div>
-    </div>
-</div>
 
-<div class="booking-modal" id="modal">
+        <div class="modal-info">
+          <h2 id="movieTitle"></h2>
+          <div class="movie-details">
+            <p><strong>Genre:</strong> <span id="modalGenre"></span></p>
+            <p><strong>Duration:</strong> <span id="modalDuration"></span></p>
+            <p><strong>Rating:</strong> <span id="modalRating"></span></p>
+          </div>
+          <p id="modalDescription"></p>
+          <div class="showtimes">
+            <h3>Showtimes</h3>
+            <div class="showtimeButtons">
+              <!-- Buttons goes here -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Booking Modal -->
+  <div id="bookingModal" class="modal">
     <div class="modal-content booking-modal-content">
-        <span class="close booking-close">&times;</span>
-        <div class="booking-header">
-            <h2 class="bookingMovieTitle"></h2>
+      <span class="close booking-close"> &times; </span>
+      <div class="booking-header">
+        <h2 id="bookingMovieTitle"></h2>
+        <p id="bookingShowtime"></p>
+      </div>
 
-            <p id="bookingShowtime"></p>
+      <div class="seating-container">
+        <div class="screen">
+          <div class="screen-label">SCREEN</div>
         </div>
-        <div class="seating-container">
-            <div class="screen">
-                <div class="screen-label">SCREEN</div>
-            </div>
-            <div class="seating-chart" id="seatingchart">
-
-            </div>
-
-            <div class="seat-legend">
-                <div class="legend-item">
-                    <div class="seat-available"></div>
-                    <span>Available</span>
-                </div>
-                <div class="seat-legend">
-                <div class="legend-item">
-                    <div class="seat-available"></div>
-                    <span>Selected</span>
-                </div>
-                <div class="seat-legend">
-                <div class="legend-item">
-                    <div class="seat-available"></div>
-                    <span>Occupied</span>
-                </div>
-            </div>
-
-            <div class="booking-summary">
-                <div class="selected-seats">
-                    <span>Selected Seat <span id="selectedseatdisplay"></span></span>
-                </div>
-                <div class="total-price">
-                    <span>Total Price: $<span id="Totalprice">0.00</span></span>
-                </div>
-
-           <button class="
-           book-ticket-btn" id="bookTicketbtn">Book Ticket</button>
-
-            </div>
+        <div class="seating-chart" id="seatingChart">
+          <!-- contaings different seats -->
         </div>
+
+        <div class="seat-legend">
+          <div class="legend-item">
+            <div class="seat available"></div>
+            <span>Available</span>
+          </div>
+          <div class="legend-item">
+            <div class="seat selected"></div>
+            <span>Selected</span>
+          </div>
+          <div class="legend-item">
+            <div class="seat occupied"></div>
+            <span>Occupied</span>
+          </div>
+        </div>
+
+        <div class="booking-summary">
+          <div class="selected-seats">
+            <span>Selected Seats: <span id="selectedSeatDisplay"></span></span>
+          </div>
+          <div class="total-price">
+            <span>Total Price: $<span id="totalPrice">0.00</span></span>
+          </div>
+
+          <button class="book-ticket-btn" id="bookTicketBtn">Book Ticket</button>
+        </div>
+
+      </div>
     </div>
-</div>
+  </div>
 
-
-
-<footer class="footer">
-<div class="container">
-    <div class="footer-content">
+  <!-- Footer Section -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
         <div class="footer-section">
-            <h3>Cinema Saga</h3>
-            <p>bringing the magic of Movies closer to you,one frame at a time</p>
+          <h3>Cinema Saga</h3>
+          <p>Bringing the magic of movies closer to you, one frame at a time. </p>
         </div>
         <div class="footer-section">
-            <h4>Quick Links</h4>
-            <ul>
-                <li><a href="Home">Home</a></li>
-                <li><a href="Movies">Movies</a></li>
-                <li><a href="Showtime">Showtime</a></li>
-            </ul>
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#movie">Movies</a></li>
+            <li><a href="#cinema">Showtime</a></li>
+          </ul>
         </div>
-          <div class="footer-section">
-            <h4>Contact Info</h4>
-            <p>
-                <i class="fas fa-phone"></i>
-                (234)8104064722
-            </p>
-             <h4>email</h4>
-            <p>
-                <i class="fas fa-envelope"></i>
+        <div class="footer-section" id="contact">
+          <h4>Contact Info</h4>
+          <p>
+            <i class="fas fa-phone"></i>
+            (234)9019721058
+          </p>
+          <p>
+            <i class="fas fa-envelope"></i>
             info@cinemasaga.com
-            </p>
-             <h4>Adress</h4>
-            <p>
-                <i class="fas fa-map-marker-alt"></i>
-                107 lagos street,united state of Nigeria
-            </p>
+          </p>
+          <p>
+            <i class="fas fa-map-marker-alt"></i>
+            107 Lagos Street, United State of Nigeria
+          </p>
         </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="currentYear">2026</span> Cinemasaga. All right reserved.</p>
+      </div>
     </div>
+  </footer>
 
-    <div class="footer-button">
-        <p>&copy; <span id="currentyear">2026</span> cinema. All reserved</p>
-    </div>
-</div>
-</footer>
-
-
-    <script src="script.js"></script>
+  <script src="script.js"></script>
 </body>
+
 </html>
